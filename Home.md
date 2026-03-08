@@ -1,6 +1,6 @@
 # Neuro Karaoke API Documentation
 
-Welcome to the **Neuro Karaoke Wrapper** API wiki — a reference for most of the endpoints used by the Neuro Karaoke ecosystem.
+Welcome to the **Neuro Karaoke Wrapper** API wiki — a reference for most of the important endpoints used by the Neuro Karaoke ecosystem.
 
 ## Base URLs
 
