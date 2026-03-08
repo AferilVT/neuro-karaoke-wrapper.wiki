@@ -22,7 +22,10 @@ Welcome to the **Neuro Karaoke Wrapper** API wiki — a reference for most of th
 | 1.3 | GET | [`/api/playlist/public`](Playlists#13-get-public-playlists) | List public playlists |
 | 2.1 | GET | [`/api/stats/cover-distribution`](Statistics) | Cover distribution stats |
 | 3.1 | GET | [`/api/artists`](Artists) | List all artists |
-| 4.1 | GET | [`/api/songs/{id}/lyrics`](Songs) | Get synced lyrics |
+| 4.1 | GET | [`/api/songs/{id}/lyrics`](Songs#41-get-song-lyrics) | Get synced lyrics |
+| 4.2 | POST | [`/api/songs`](Songs#42-search-songs) | Search and filter songs |
+| 4.3 | GET | [`/api/songs/{id}`](Songs#43-get-song-details) | Get song details |
+| 4.4 | GET | [`/api/polls/song/{id}`](Songs#44-get-song-poll) | Get song poll data |
 | 5.1 | GET | [`/api/explore/trendings`](Explore) | Trending songs |
 | 6.1 | GET | [`/api/radio/current-state`](Radio#61-get-current-radio-state) | Radio state |
 | 6.2 | GET | [`/listen/neuro_21/radio.mp3`](Radio#62-radio-audio-stream) | Radio audio stream |

@@ -14,6 +14,9 @@
   - [Get All Artists](Artists#31-get-all-artists)
 - **[Songs](Songs)**
   - [Get Song Lyrics](Songs#41-get-song-lyrics)
+  - [Search Songs](Songs#42-search-songs)
+  - [Get Song Details](Songs#43-get-song-details)
+  - [Get Song Poll](Songs#44-get-song-poll)
 - **[Explore](Explore)**
   - [Trending Songs](Explore#51-trending-songs)
 - **[Radio](Radio)**
