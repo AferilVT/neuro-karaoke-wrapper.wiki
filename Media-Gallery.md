@@ -164,16 +164,12 @@ GET https://api.neurokaraoke.com/api/media/artists
 
 ## Single media item
 
-🔍 **`GET /api/media/{mediaId}`** — public read
-🔍 **`PUT /api/media/{mediaId}`** — Bearer, curator
-🔍 **`DELETE /api/media/{mediaId}`** — Bearer, curator
+🔍 **`GET /api/media/{mediaId}`**
 
-Fetch or edit one image. `OPTIONS` reports `Allow: GET, PUT, DELETE`. The read presumably returns
-a single [media object](Common-Patterns#media-object); no client here calls it.
+Fetch one image. Presumably returns a single [media object](Common-Patterns#media-object); no
+client here calls it.
 
-> `/api/media/gallery`, `/api/media/tags`, and `/api/media/artists` all report the same `Allow`
-> header as `/api/media/{id}` because they collide with this route pattern. Their `GET` behaviour
-> is verified and distinct; ignore the shared `PUT`/`DELETE` in the `Allow` list for those three.
+> Write verbs on this route exist but are curator-only and are deliberately not documented here.
 
 ---
 

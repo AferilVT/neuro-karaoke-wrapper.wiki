@@ -33,7 +33,6 @@
 - [Artists](Artists)
 - [Lyrics](Lyrics)
   - [Synced lyrics](Lyrics#first-party-synced-lyrics)
-  - [Translation](Lyrics#translate-lyrics)
   - [LRCLIB fallback](Lyrics#lrclib-fallback)
 
 ---

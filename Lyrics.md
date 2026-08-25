@@ -1,10 +1,9 @@
 # Lyrics
 
-Three sources, in the order the clients try them:
+Two sources, in the order the clients try them:
 
 1. [First-party synced lyrics](#first-party-synced-lyrics) — `/api/songs/{id}/lyrics`
 2. [LRCLIB](#lrclib-fallback) — public community lyrics database
-3. [Translation](#translate-lyrics) — overlays a second language on lines you already have
 
 ---
 
@@ -67,60 +66,6 @@ Lyrics are keyed by **song UUID**, and the audio URL is often all you have. Two 
 
 > ⚠️ Passing an **audio URL** where a UUID is expected fails silently — you get an empty array,
 > not an error.
-
----
-
-## Translate lyrics
-
-📝 **`POST /api/lyrics/translate`** — Bearer
-
-Sends lines you already have and gets translations back, aligned index-for-index.
-
-```http
-POST https://api.neurokaraoke.com/api/lyrics/translate
-Authorization: Bearer <jwt>
-Content-Type: application/json
-
-{
-  "songID": "005c9cb9-a671-41b4-afcd-af5e76ade068",
-  "lyrics": [
-    { "time": 5.37,  "text": "First lyric line" },
-    { "time": 10.12, "text": "Second lyric line" }
-  ]
-}
-```
-
-| Field | Type | Description |
-|---|---|---|
-| `songID` | string | Song UUID — note the capital `ID` |
-| `lyrics[].time` | number | Offset in **seconds** (a float), not milliseconds and not a TimeSpan string |
-| `lyrics[].text` | string | Source line |
-
-### Response — `200 OK`
-
-Three shapes are accepted by the clients; handle whichever arrives:
-
-```json
-{ "translations": ["第一行", "第二行"] }
-```
-
-```json
-{ "lines": [{ "text": "第一行" }, { "text": "第二行" }] }
-```
-
-```json
-{ "items": [{ "text": "第一行" }, { "text": "第二行" }] }
-```
-
-### Merge rule
-
-The contract is **positional**. Clients only apply translations when
-`translations.length === lines.length`; otherwise they discard the whole response rather than
-risk misaligning lines. Blank translations, and translations identical to the source, are
-skipped.
-
-> The time unit differs between the two lyric endpoints: `/api/songs/{id}/lyrics` returns a
-> TimeSpan **string**, while `/api/lyrics/translate` wants **float seconds**. Convert.
 
 ---
 

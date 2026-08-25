@@ -90,19 +90,11 @@ value as `Other`.
 ## Single soundbite
 
 🔍 **`GET /api/soundbites/{id}`**
-🔍 **`PUT /api/soundbites/{id}`** — Bearer
-🔍 **`DELETE /api/soundbites/{id}`** — Bearer
 
-`OPTIONS` reports `Allow: GET, PUT, DELETE`. Edit/delete are owner or curator surfaces.
+Fetch one soundbite.
 
----
-
-## Report a play
-
-🔍 **`PUT /api/soundbites/{id}/play`**
-
-Increments `playCount`. `OPTIONS` reports `Allow: PUT` and no auth appears to be required — the
-soundbite analogue of [`PUT /api/songs/playCount/{id}`](Songs#report-a-play). No request body.
+> Write verbs on this route exist but are uploader/curator-only and are deliberately not
+> documented here.
 
 ---
 

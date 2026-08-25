@@ -136,13 +136,11 @@ A bare array of the valid `category` values. No labels — the mapping in the
 ## Single video
 
 🔍 **`GET /api/video/{videoId}`** — note the **singular** `video`
-🔍 **`PUT /api/video/{videoId}`** — Bearer
-🔍 **`DELETE /api/video/{videoId}`** — Bearer
 
-`OPTIONS` on `/api/videos/{id}` reports `GET` only, while the singular `/api/video/{id}` reports
-`GET, PUT, DELETE`. Both route patterns exist.
+Both `/api/videos/{id}` and the singular `/api/video/{id}` route.
 
-`POST /api/videos` also exists — the upload surface.
+> Write verbs on these routes exist but are uploader/curator-only and are deliberately not
+> documented here.
 
 ---
 
@@ -230,7 +228,6 @@ The nested `video.url` is a Bunny `play.mp4` here rather than an embed page, and
 ## Single quote
 
 🔍 **`GET /api/quotes/{quoteId}`**
-🔍 **`DELETE /api/quotes/{quoteId}`** — Bearer
 
 An unknown ID returns `400` with the bare string `"Quote not found"`.
 

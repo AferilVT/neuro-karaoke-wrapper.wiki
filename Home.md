@@ -96,7 +96,6 @@ published. Be a good citizen.
 | Method | Endpoint | Auth |
 |---|---|---|
 | GET | [`/api/songs/{id}/lyrics`](Lyrics#first-party-synced-lyrics) | — |
-| POST | [`/api/lyrics/translate`](Lyrics#translate-lyrics) | Bearer |
 | GET | [`lrclib.net/api/get`](Lyrics#lrclib-fallback) | — |
 | GET | [`lrclib.net/api/search`](Lyrics#lrclib-fallback) | — |
 
@@ -114,7 +113,7 @@ published. Be a good citizen.
 | GET | [`/api/media/gallery`](Media-Gallery#browse-the-gallery) | — |
 | GET | [`/api/media/tags`](Media-Gallery#tag-cloud) | — |
 | GET | [`/api/media/artists`](Media-Gallery#art-artists) | — |
-| GET · PUT · DELETE | [`/api/media/{id}`](Media-Gallery#single-media-item) | Bearer for writes |
+| GET | [`/api/media/{id}`](Media-Gallery#single-media-item) | — |
 
 ### [Videos & Quotes](Videos-and-Quotes)
 
@@ -122,17 +121,16 @@ published. Be a good citizen.
 |---|---|---|
 | GET | [`/api/videos`](Videos-and-Quotes#list-videos) | — |
 | GET | [`/api/videos/categories`](Videos-and-Quotes#video-categories) | — |
-| GET · PUT · DELETE | [`/api/video/{id}`](Videos-and-Quotes#single-video) | Bearer for writes |
+| GET | [`/api/video/{id}`](Videos-and-Quotes#single-video) | — |
 | GET | [`/api/quotes`](Videos-and-Quotes#list-quotes) | — |
-| GET · DELETE | [`/api/quotes/{id}`](Videos-and-Quotes#single-quote) | Bearer for delete |
+| GET | [`/api/quotes/{id}`](Videos-and-Quotes#single-quote) | — |
 
 ### [Soundbites](Soundbites)
 
 | Method | Endpoint | Auth |
 |---|---|---|
 | GET | [`/api/soundbites`](Soundbites#list-soundbites) | — |
-| GET · PUT · DELETE | [`/api/soundbites/{id}`](Soundbites#single-soundbite) | Bearer for writes |
-| PUT | [`/api/soundbites/{id}/play`](Soundbites#report-a-play) | — |
+| GET | [`/api/soundbites/{id}`](Soundbites#single-soundbite) | — |
 
 ### [Explore & Stats](Explore-and-Stats)
 
